@@ -1,0 +1,310 @@
+/* ======== GENERAL ======== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0a0f;
+    color: #e3e3e3;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ======== BARRA DE NAVEGACIÓN ======== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a0f2a;
+    padding: 15px 30px;
+    box-shadow: 0 0 10px #ff4d4d;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff4d4d;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff4d4d;
+}
+
+/* ======== HERO ======== */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #ff4d4d;
+    text-shadow: 0 0 15px #ff4d4d, 0 0 30px #ff1a1a;
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    font-weight: 900;
+    margin: 0;
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    margin-top: 10px;
+    color: #ff1a1a;
+}
+
+.btn-aprender {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+    color: #fff;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 20px #ff4d4d;
+    transition: all 0.3s ease;
+}
+
+.btn-aprender:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff4d4d, 0 0 60px #ff1a1a;
+}
+
+/* Botones de contacto rápido */
+.contact-buttons {
+    margin-top: 15px;
+}
+
+.contact-buttons a {
+    display: inline-block;
+    margin: 5px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+.contact-buttons a:nth-child(1) { background: #ff4d4d; } /* Teléfono */
+.contact-buttons a:nth-child(2) { background: #1a73e8; } /* Email */
+.contact-buttons a:nth-child(3) { background: #25d366; } /* WhatsApp */
+
+.contact-buttons a:hover {
+    transform: scale(1.1);
+    filter: brightness(1.2);
+}
+
+/* ======== INFO ======== */
+.info {
+    margin: 60px auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.info h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+.info p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.benefit-card {
+    background: #1a0f2a;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 0 15px #ff4d4d;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #ff4d4d;
+}
+
+.benefit-card h3 {
+    color: #ff4d4d;
+    margin-bottom: 10px;
+}
+
+.benefit-card p {
+    font-size: 16px;
+}
+
+.info img {
+    width: 80%;
+    max-width: 500px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #ff4d4d;
+    transition: transform 0.3s ease;
+}
+
+.info img:hover {
+    transform: scale(1.05);
+}
+
+/* ======== FORMULARIOS LADO A LADO ======== */
+.form-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.formulario {
+    background: #1a0f2a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff4d4d;
+    width: 450px;
+    min-width: 300px;
+}
+
+.formulario h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #ff4d4d;
+    text-shadow: 0 0 10px #ff4d4d;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.formulario input,
+.formulario textarea {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    background: #2a1a3d;
+    color: #fff;
+    font-size: 16px;
+    box-shadow: inset 0 0 10px #000;
+}
+
+.formulario input:focus,
+.formulario textarea:focus {
+    outline: none;
+    border: 2px solid #ff4d4d;
+    box-shadow: 0 0 15px #ff4d4d;
+}
+
+.formulario button {
+    background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff4d4d;
+    transition: all 0.3s ease;
+}
+
+.formulario button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #ff4d4d, 0 0 60px #ff1a1a;
+}
+
+/* ======== SELECT PERSONALIZADO ======== */
+.custom-select {
+    position: relative;
+    cursor: pointer;
+}
+
+.select-box {
+    background: #2a1a3d;
+    padding: 12px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: inset 0 0 5px #000;
+}
+
+.select-options {
+    display: none;
+    position: absolute;
+    top: 45px;
+    left: 0;
+    width: 100%;
+    background: #2a1a3d;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ff4d4d;
+    z-index: 10;
+}
+
+.select-options div {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.select-options div:hover {
+    background: #ff4d4d;
+}
+
+/* Mostrar opciones al hacer clic en JS */
+.select-box.active + .select-options {
+    display: block;
+}
+
+/* ======== CHECKBOX ======== */
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
